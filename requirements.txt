@@ -6,7 +6,7 @@
 #
 --extra-index-url https://download.pytorch.org/whl/cpu
 
-annotated-doc==0.0.5
+annotated-doc==0.0.7
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   fastapi
@@ -15,17 +15,18 @@ annotated-types==0.8.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   pydantic
-anyio==4.15.1
+anyio==4.16.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   httpx
+    #   httpx2
     #   openai
     #   starlette
 argon2-cffi==25.1.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   minio
-argon2-cffi-bindings==26.1.0
+argon2-cffi-bindings==26.2.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   argon2-cffi
@@ -47,7 +48,7 @@ catalogue==2.0.10
     #   spacy
     #   srsly
     #   thinc
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   httpcore
@@ -58,19 +59,20 @@ cffi==2.1.1
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   argon2-cffi-bindings
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   requests
-click==8.5.0
+click==8.5.1
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   huggingface-hub
     #   spacy
     #   uvicorn
+    #   weasel
 cloudpathlib==0.26.0
     # via weasel
-cloudpickle==3.1.2
+cloudpickle==3.1.3
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   joblib
@@ -104,7 +106,7 @@ googleapis-common-protos==1.76.0
     #   opentelemetry-exporter-otlp-proto-grpc
 greenlet==3.5.6
     # via sqlalchemy
-grpcio==1.85.0
+grpcio==1.86.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   opentelemetry-exporter-otlp-proto-grpc
@@ -112,22 +114,27 @@ h11==0.16.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   httpcore
+    #   httpcore2
     #   uvicorn
-hf-xet==1.7.0
+hf-xet==1.8.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   huggingface-hub
 httpcore==1.0.9
+    # via httpx
+httpcore2==2.17.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
-    #   httpx
-httpx==0.28.1
+    #   httpx2
+httpx==0.29.0
+    # via
+    #   openai
+    #   weasel
+httpx2==2.17.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   huggingface-hub
-    #   openai
-    #   weasel
-huggingface-hub==1.33.0
+huggingface-hub==2.5.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   sentence-transformers
@@ -138,13 +145,14 @@ idna==3.20
     #   -r requirements/torch-cpu-requirements.txt
     #   anyio
     #   httpx
+    #   httpx2
     #   requests
 jinja2==3.1.6
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   spacy
     #   torch
-jiter==0.18.0
+jiter==0.19.0
     # via openai
 jmespath==1.1.0
     # via
@@ -156,7 +164,7 @@ joblib==1.6.0
     #   -r requirements/torch-cpu-requirements.txt
     #   scikit-learn
     #   scikit-optimize
-markdown-it-py==4.2.0
+markdown-it-py==4.3.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   rich
@@ -179,7 +187,7 @@ murmurhash==1.0.16
     #   preshed
     #   spacy
     #   thinc
-narwhals==2.27.1
+narwhals==2.30.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   scikit-learn
@@ -202,7 +210,7 @@ numpy==1.26.4
     #   transformers
 openai==1.109.1
     # via -r requirements/requirements.in
-opentelemetry-api==1.45.1
+opentelemetry-api==1.45.2
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   opentelemetry-exporter-otlp-proto-grpc
@@ -212,41 +220,41 @@ opentelemetry-api==1.45.1
     #   opentelemetry-instrumentation-logging
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
-opentelemetry-exporter-otlp-common==0.66b1
+opentelemetry-exporter-otlp-common==0.66b2
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-exporter-otlp-proto-common==1.45.1
+opentelemetry-exporter-otlp-proto-common==1.45.2
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-exporter-otlp-proto-grpc==1.45.1
+opentelemetry-exporter-otlp-proto-grpc==1.45.2
     # via -r requirements/torch-cpu-requirements.txt
-opentelemetry-instrumentation==0.66b1
+opentelemetry-instrumentation==0.66b2
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
     #   opentelemetry-instrumentation-logging
-opentelemetry-instrumentation-asgi==0.66b1
+opentelemetry-instrumentation-asgi==0.66b2
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   opentelemetry-instrumentation-fastapi
-opentelemetry-instrumentation-fastapi==0.66b1
+opentelemetry-instrumentation-fastapi==0.66b2
     # via -r requirements/torch-cpu-requirements.txt
-opentelemetry-instrumentation-logging==0.66b1
+opentelemetry-instrumentation-logging==0.66b2
     # via -r requirements/torch-cpu-requirements.txt
-opentelemetry-proto==1.45.1
+opentelemetry-proto==1.45.2
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   opentelemetry-exporter-otlp-proto-common
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-sdk==1.45.1
+opentelemetry-sdk==1.45.2
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   opentelemetry-exporter-otlp-common
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-semantic-conventions==0.66b1
+opentelemetry-semantic-conventions==0.66b2
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   opentelemetry-instrumentation
@@ -254,12 +262,12 @@ opentelemetry-semantic-conventions==0.66b1
     #   opentelemetry-instrumentation-fastapi
     #   opentelemetry-instrumentation-logging
     #   opentelemetry-sdk
-opentelemetry-util-http==0.66b1
+opentelemetry-util-http==0.66b2
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
-packaging==26.3
+packaging==26.4
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   huggingface-hub
@@ -294,19 +302,20 @@ pycparser==3.12
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   cffi
-pycryptodome==4.2.0
+pycryptodome==4.7.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   minio
-pydantic==2.14.1
+pydantic==2.14.4
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   fastapi
     #   openai
     #   spacy
     #   thinc
+    #   typer
     #   weasel
-pydantic-core==2.50.1
+pydantic-core==2.50.5
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   pydantic
@@ -319,17 +328,17 @@ python-dateutil==2.9.0.post0
     #   -r requirements/torch-cpu-requirements.txt
     #   botocore
     #   pandas
-pytz==2026.5
+pytz==2026.6
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   pandas
-pyyaml==6.0.3
+pyyaml==6.0.4
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   huggingface-hub
     #   pyaml
     #   transformers
-regex==2026.9.29
+regex==2026.11.30
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   tiktoken
@@ -337,6 +346,7 @@ regex==2026.9.29
 requests==2.34.2
     # via
     #   -r requirements/torch-cpu-requirements.txt
+    #   smart-open
     #   spacy
     #   tiktoken
 rich==15.0.0
@@ -358,7 +368,7 @@ scikit-learn==1.9.1
     #   sentence-transformers
 scikit-optimize==0.10.2
     # via -r requirements/torch-cpu-requirements.txt
-scipy==1.16.3
+scipy==1.17.1
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   scikit-learn
@@ -374,7 +384,7 @@ six==1.17.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   python-dateutil
-smart-open==8.0.4
+smart-open[http]==10.0.1
     # via weasel
 sniffio==1.3.1
     # via openai
@@ -384,9 +394,9 @@ spacy-legacy==3.0.12
     # via spacy
 spacy-loggers==1.0.5
     # via spacy
-sqlalchemy==1.4.52
+sqlalchemy==1.4.54
     # via -r requirements/torch-cpu-requirements.txt
-srsly==2.5.5
+srsly==2.5.6
     # via
     #   spacy
     #   thinc
@@ -401,7 +411,7 @@ sympy==1.14.0
     #   torch
 thinc==8.3.14
     # via spacy
-threadpoolctl==3.7.0
+threadpoolctl==3.8.0
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   scikit-learn
@@ -431,7 +441,12 @@ transformers==5.20.2
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   sentence-transformers
-typer==0.27.3
+truststore==0.10.5
+    # via
+    #   -r requirements/torch-cpu-requirements.txt
+    #   httpcore2
+    #   httpx2
+typer==0.29.3
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   spacy
@@ -443,6 +458,7 @@ typing-extensions==4.16.0
     #   anyio
     #   fastapi
     #   grpcio
+    #   httpx2
     #   huggingface-hub
     #   minio
     #   openai
@@ -456,7 +472,7 @@ typing-extensions==4.16.0
     #   starlette
     #   torch
     #   typing-inspection
-typing-inspection==0.4.4
+typing-inspection==0.4.5
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   fastapi
@@ -467,16 +483,16 @@ urllib3==2.8.0
     #   botocore
     #   minio
     #   requests
-uvicorn==0.54.0
+uvicorn==0.55.0
     # via -r requirements/torch-cpu-requirements.txt
 wasabi==1.1.3
     # via
     #   spacy
     #   thinc
     #   weasel
-weasel==1.0.0
+weasel==1.0.1
     # via spacy
-wrapt==2.5.1
+wrapt==2.5.2
     # via
     #   -r requirements/torch-cpu-requirements.txt
     #   opentelemetry-instrumentation
